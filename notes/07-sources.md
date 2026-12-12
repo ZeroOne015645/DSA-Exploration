@@ -66,4 +66,31 @@
 - [ASML 載台與量測原理](https://www.asml.com/en/technology/lithography-principles/mechanics-and-mechatronics)　解釋兩片晶圓的量測和曝光怎麼重疊。
 - [ASML 2024 Investor Day，第 29 頁](https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit994.htm)　NXE:3800E 的匹配套刻、每小時片數和劑量註腳。這裡採用明確標了條件的歷史規格，讓[工程算例](05-engineering.md)可以重算。
 
+## G　成形階段的磁場、循環與振動
+
+對應[第 08 篇](08-formation.md)。讀這些結果時先看材料、施力方向、處理時間和最後量了什麼。磁場、循環退火與振動目前各有能參照的研究，四者在同一片上能否互補，是這輪提出的問題。
+
+- [PS-b-PMMA 薄膜的電場取向，2004](https://doi.org/10.1021/ma035805g)　從「材料有沒有極性」出發，這是電場那一支。
+- [Rokhlenko 等，Physical Review Letters，2015](https://doi.org/10.1103/PhysRevLett.115.258302) · [作者公開全文](https://jamming.research.yale.edu/files/papers/PhysRevLett.115.pdf)　圖 1 看層面法線和磁場的關係，圖 3 看冷卻速率與場強，圖 5 看共同取向的區域大小。[2017 年的混摻研究](https://doi.org/10.1021/acsmacrolett.7b00036)接著比較晶域大小的差異。
+- [Controlling orientational order in block copolymers using low-intensity magnetic fields，PNAS，2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5692580/)　圖 1 可以直接看兩塊永久磁鐵的配置，圖 4 看不同場強、冷卻速率和液晶添加物的效果。原論文的 0.99 是取向序參數。
+- [NIST，低於有序－無序轉換溫度的區域退火](https://www.nist.gov/publications/orientational-order-block-copoloymer-films-zone-annealed-below-order-disorder)　鏈段取得移動能力後，仍能保留分區。
+- [Cyclic Solvent Annealing Improves Feature Orientation，2016](https://doi.org/10.1021/acs.macromol.5b02107) · [延伸閱讀，UCSB 學位論文第 4 章](https://escholarship.org/content/qt1g85s9dt/qt1g85s9dt.pdf#page=70)　反覆溶脹與收縮的模型。對照固定溶劑條件和溫度循環，重點在薄膜厚度方向的取向與記憶效應。
+- [Automated solvent vapor annealing，Soft Matter，2019](https://doi.org/10.1039/C9SM01322A)　用回授控制膜厚和溶脹，實際執行快速循環。可參照如何控制同一層的變化。
+- [佛羅里達大學，Kapitza 倒立擺](https://cmp.phys.ufl.edu/files/Kapitza-pendulum.html)　保留動態穩定化的靈感來源。薄膜的對應依據往下看振盪剪切。
+- [層狀 BCP 的振盪剪切穩定性，2002](https://www-users.cse.umn.edu/~vinals/mss/peilong4_mac.pdf) · [兩種取向間的晶界運動，2003](https://doi.org/10.1021/ma034083q)　理論模型分別處理哪些取向會失穩、晶界在完整週期後有沒有淨位移。
+- [APS 會議摘要，2008](https://meetings-archive.aps.org/mar/2008/r1/39/)　透過黏性流體在薄膜施加振盪剪切。球狀與圓柱狀微區的實驗可用來想施力方式。
+- [表面振動形成週期性聚合物圖案，2008](https://doi.org/10.1021/la802255b) · [化學預圖案與鏈變形，2016](https://doi.org/10.1038/ncomms12366)　前者給聲波與圖案尺度的參照，後者討論基底匹配與鏈伸縮的代價。兩項研究分別處理不同系統。
+
+## H　影像辨識、埋藏結構與缺陷密度
+
+對應[第 09 篇](09-inspection.md)與[第 04 篇補上的 Y 形](04-geometry.md)。
+
+- [Automated Defect and Correlation Length Analysis，2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4514826/)　圖 6、7 把線條拆成端點、分岔點等基本結構。原文也討論分割和二值化可能造成的假連接。
+- [Enabling data-driven design of block copolymer self-assembly，2025](https://doi.org/10.1038/s41597-025-05379-w)　參照 SEM 影像分析、線距和缺陷資料如何一起記錄。
+- [KU Leuven，EUV 與 DSA 互補研究](https://research.kuleuven.be/portal/en/project/3E200688)　研究中結合光學檢查和電子束複查，並以人造缺陷比較 DSA 前後的圖案。
+- [NIST，DSA 薄膜埋藏結構量測，2014](https://www.nist.gov/publications/characterization-buried-structure-directed-self-assembly-block-copolymers)　用共振小角 X 光散射重建膜內結構，對應上層看起來排好之後，怎麼知道底層還留下什麼。
+- [MRS Communications 綜述，2025](https://doi.org/10.1557/s43579-025-00841-7)　文中「DSA processing considerations for achieving high pattern uniformity」一節列出每 100 cm² 少於一個缺陷的參考目標。[2015 ITRS 路線圖](https://www.semiconductors.org/wp-content/uploads/2018/06/3_2015-ITRS-2.0-ERM.pdf#page=15)可對照邏輯與記憶體對可轉印缺陷的要求差異。
+
+循環退火的新增缺陷數、卜瓦松抽樣面積和第 50 條線的追蹤範例都是這份筆記的推演。重算時用各篇列出的假設即可。
+
 [回到首頁](../README.md) · [回到原話](00-record.md)
