@@ -83,9 +83,10 @@
 
 ## H　影像辨識、埋藏結構與缺陷密度
 
-對應[第 09 篇](09-inspection.md)與[第 04 篇補上的 Y 形](04-geometry.md)。
+對應[第 09 篇](09-inspection.md)與[第 04 篇的 Y 形與兩相橋接](04-geometry.md)。
 
-- [Automated Defect and Correlation Length Analysis，2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4514826/)　圖 6、7 把線條拆成端點、分岔點等基本結構。原文也討論分割和二值化可能造成的假連接。
+- [Automated Defect and Correlation Length Analysis，2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4514826/)　圖 6、7 把線條拆成端點、分岔點等基本結構。補圖 S4E、F 對照斷線與搭橋產生的 H 形，也討論分割和二值化可能造成的假連接。
+- [US20170287126A1，圖 2F](https://patents.google.com/patent/US20170287126A1/en)　PS 與 PMMA 都可能形成埋藏橋接。另看 [PS-b-P2VP 薄膜實驗，圖 2a、4a](https://www.mdpi.com/2073-4360/17/9/1242)，比較圓柱之間的頸狀連接與鉑奈米線複製結果。
 - [Enabling data-driven design of block copolymer self-assembly，2025](https://doi.org/10.1038/s41597-025-05379-w)　參照 SEM 影像分析、線距和缺陷資料如何一起記錄。
 - [KU Leuven，EUV 與 DSA 互補研究](https://research.kuleuven.be/portal/en/project/3E200688)　研究中結合光學檢查和電子束複查，並以人造缺陷比較 DSA 前後的圖案。
 - [NIST，DSA 薄膜埋藏結構量測，2014](https://www.nist.gov/publications/characterization-buried-structure-directed-self-assembly-block-copolymers)　用共振小角 X 光散射重建膜內結構，對應上層看起來排好之後，怎麼知道底層還留下什麼。
